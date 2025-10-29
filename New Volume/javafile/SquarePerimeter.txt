@@ -1,0 +1,14 @@
+public class SquarePerimeter
+{
+public static void main(String[] args)
+{ 
+Scaner sc= new scanner(System.in);
+double d=sc. nextDouble();
+double s=d/Math.sqrt(2);
+double area=s*s;
+double p=4*s;
+System.out.println("side:",s);
+}
+}
+
+

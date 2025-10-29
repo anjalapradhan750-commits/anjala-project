@@ -1,0 +1,11 @@
+public class Swap
+{
+public static void main(String arg[])
+{
+int a=5,b=10;
+a=a+b;
+b=a-b;
+a=a-b;
+System.out.println("after swap:a="+ a +",b=" + b);
+}
+}
